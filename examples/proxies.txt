@@ -1,0 +1,2 @@
+# Add proxies like http://user:pass@host:port or host:port
+http://127.0.0.1:8080

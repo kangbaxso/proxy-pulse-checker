@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+missions.db
+.pytest_cache/

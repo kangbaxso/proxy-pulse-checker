@@ -1,0 +1,4 @@
+{
+  "name": "proxy-pulse-checker",
+  "description": "Fast proxy list validator with latency scoring and JSON export."
+}
